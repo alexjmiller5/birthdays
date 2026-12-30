@@ -143,7 +143,7 @@ Never commit team, device, profile, or private signing values.
 Tests include birthday boundaries, pagination, malformed responses,
 notification reconciliation, Keychain persistence, failed-sync retention,
 onboarding and real simulator notification delivery after leaving the app.
-The icon uses [Tabler gift](https://api.iconify.design/tabler:gift.svg), MIT;
+The icon uses [Tabler gift](https://api.iconify.design/tabler/gift.svg), MIT;
 license included in `ios/App/Tabler-LICENSE.txt`.
 
 ## Python Tasks adapter
